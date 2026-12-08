@@ -16,7 +16,8 @@ Static site for Galleon Growth (founder: Golda Gomez). Deployed on Vercel from t
 ## Blog rulebook (approved by Golda; follow strictly)
 
 ### Schedule and mode
-- Twice a month. One post per run.
+- Twice a month (1st and 15th, morning Madrid time). One post per run.
+- Byline: "By Golda Gomez" (the build script adds it).
 - Rotate topics: AI for small businesses → go-to-market → lead generation → marketing → EU–Philippines market entry → repeat. Check `blog/posts.json` for the last category and pick the next.
 - Mode: DRAFT until Golda approves switching to auto-publish. In draft mode, push the post to a branch named `draft/<slug>` (not `main`) and send Golda the title, summary and the Vercel preview link.
 
@@ -50,6 +51,6 @@ Static site for Galleon Growth (founder: Golda Gomez). Deployed on Vercel from t
 ### Keyword bank (main keywords; pick one per post)
 - AI for small businesses: AI for small business marketing; AI marketing tools for small business; how to use ChatGPT for marketing; AI agents for small business; marketing automation for small business; AI content creation for small business
 - Go-to-market: go-to-market strategy for startups; go-to-market plan template; product launch strategy; how to launch a new product; positioning and messaging; startup marketing strategy
-- Lead generation: B2B lead generation strategies; lead generation for small business; how to get more leads; LinkedIn lead generation; lead nurturing email sequence; CRM for small business
-- Marketing: fractional CMO; fractional head of marketing; marketing strategy for startups; small business marketing plan; brand positioning for startups; marketing budget for small business
+- Lead generation (incl. demand): demand generation strategy; demand generation vs lead generation; B2B marketing strategy; enterprise marketing; account-based marketing (ABM); ABM for B2B SaaS; B2B lead generation strategies; lead generation for small business; how to get more leads; LinkedIn lead generation; lead nurturing email sequence; CRM for small business
+- Marketing (incl. search): SEO for small business; AEO (answer engine optimization); GEO (generative engine optimization); how to get recommended by ChatGPT and AI search; SEM (search engine marketing); Google Ads for small business; fractional CMO; fractional head of marketing; marketing strategy for startups; small business marketing plan; brand positioning for startups; marketing budget for small business
 - EU–Philippines market entry: expanding to the Philippines; how to enter the Philippine market; marketing in the Philippines; Philippines consumer trends; European brands in Southeast Asia; Filipino brands expanding to Europe
