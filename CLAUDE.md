@@ -13,9 +13,43 @@ Static site for Galleon Growth (founder: Golda Gomez). Deployed on Vercel from t
 3. Run `python3 tools/build_blog.py`. It builds `blog/<slug>.html`, refreshes `blog.html` and the latest three on `resources.html`.
 4. Commit and push to `main`.
 
-## Voice and rules for posts
-- Audience: founders, startups, small businesses, solo entrepreneurs. Practical, warm, plain English, short paragraphs. 600–900 words.
-- Topics: AI and automation for marketing, go-to-market, fractional marketing leadership, brand and positioning, lead generation, EU–Philippines market entry.
-- Never use "gold" or "gold to market" puns. Do not mention Clariscale.
-- No invented statistics, client names, results or quotes. Do not name confidential clients.
-- End with a soft call to action to book a call.
+## Blog rulebook (approved by Golda; follow strictly)
+
+### Schedule and mode
+- Twice a month. One post per run.
+- Rotate topics: AI for small businesses → go-to-market → lead generation → marketing → EU–Philippines market entry → repeat. Check `blog/posts.json` for the last category and pick the next.
+- Mode: DRAFT until Golda approves switching to auto-publish. In draft mode, push the post to a branch named `draft/<slug>` (not `main`) and send Golda the title, summary and the Vercel preview link.
+
+### Do
+1. Write for founders, startups and small business owners. Plain English, short paragraphs, practical steps.
+2. Warm, direct, senior voice, matching the existing posts in `blog/src/`.
+3. 400–500 words maximum (hard limit 500). Clear `<h2>` subheadings and a short checklist or steps near the end.
+4. Verify every number, trend or tool feature with a web search; link reputable sources in the article. If it cannot be verified, leave it out.
+5. SEO: one main keyword (from the list below or a close variant) in the title, first paragraph and one subheading; a one-sentence excerpt; one or two internal links (`../index.html#services`, `../index.html#contact`, other posts).
+6. End with a soft invitation to book a call (`../index.html#contact`). No hard sell.
+7. Before writing, read existing post titles so the topic and angle are new.
+8. After each run, report the title, a one-line summary and the link.
+
+### Don't
+1. No invented statistics, case studies, client results, quotes or testimonials.
+2. No client names or confidential details (Tinder, ABC/Heineken, Splash, MCC, Kalinto or others) beyond what is already public on the Wall of Love page.
+3. No claims about Galleon Growth's own results or prices; no promises like "double your leads".
+4. No legal, tax, immigration or financial advice. EU–Philippines posts stay at marketing and market-entry strategy and suggest a local adviser for the rest.
+5. No profanity, curse words or crude language.
+6. Be respectful of every culture and religion. No stereotypes, no jokes about cultures, nationalities or beliefs.
+7. No politics, religion as a topic, or controversial current events. No criticism of competitors or named companies.
+8. No AI hype or fear; always show a human in the loop.
+9. No "gold" or "gold to market" puns. Do not mention Clariscale. No copying from other articles.
+10. No images from the web. Text only.
+11. Change only blog files (`blog/src/`, `blog/posts.json`, and the files `tools/build_blog.py` regenerates). Never touch other pages, menus or design.
+
+### Safety stops
+- If facts cannot be verified or anything feels uncertain, save as a draft branch only and ask Golda to review.
+- Never publish more than one post per run.
+
+### Keyword bank (main keywords; pick one per post)
+- AI for small businesses: AI for small business marketing; AI marketing tools for small business; how to use ChatGPT for marketing; AI agents for small business; marketing automation for small business; AI content creation for small business
+- Go-to-market: go-to-market strategy for startups; go-to-market plan template; product launch strategy; how to launch a new product; positioning and messaging; startup marketing strategy
+- Lead generation: B2B lead generation strategies; lead generation for small business; how to get more leads; LinkedIn lead generation; lead nurturing email sequence; CRM for small business
+- Marketing: fractional CMO; fractional head of marketing; marketing strategy for startups; small business marketing plan; brand positioning for startups; marketing budget for small business
+- EU–Philippines market entry: expanding to the Philippines; how to enter the Philippine market; marketing in the Philippines; Philippines consumer trends; European brands in Southeast Asia; Filipino brands expanding to Europe
