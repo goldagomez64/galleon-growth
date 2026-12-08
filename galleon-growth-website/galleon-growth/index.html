@@ -133,6 +133,7 @@
       <label class="full">Company<input id="co" name="co" autocomplete="organization"></label>
       <label class="full">Email<input id="em" name="em" type="email" required autocomplete="email"></label>
       <label class="full">What do you need?<select id="need" name="need"><option>Not sure yet: a Clarity Session</option><option>Go-to-Market Strategy</option><option>Fractional Head of Marketing</option><option>Coaching and Advisory</option><option>Galleon Growth Studio</option><option>Lead Generation</option><option>AI and marketing automation</option><option>EU–Philippines Market Entry</option></select></label>
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn main full" type="submit">Book my call</button>
       <p class="done" id="done" hidden></p>
     </form>
@@ -168,7 +169,13 @@ const svc=[
 document.getElementById("svc").innerHTML=svc.map(g=>`<div class="svc"><h3>${g[0]}</h3><ul>${g[1].map(s=>`<li>${s}</li>`).join("")}</ul></div>`).join("");
 const nm=document.getElementById("names");if(!matchMedia("(prefers-reduced-motion: reduce)").matches){nm.insertAdjacentHTML("beforeend",nm.innerHTML.replace(/<span>/g,'<span aria-hidden="true">'));}
 const form=document.getElementById("lead"),done=document.getElementById("done");
-form.addEventListener("submit",e=>{e.preventDefault();const n=document.getElementById("fn").value.trim();done.textContent=`Thanks${n?", "+n:""}. This preview form doesn't send messages yet. Please reach Golda on LinkedIn at linkedin.com/in/goldagomez to book your call.`;done.hidden=false;});
+form.addEventListener("submit",async e=>{e.preventDefault();const btn=form.querySelector('button[type="submit"]'),v=id=>document.getElementById(id).value.trim(),n=v("fn");
+btn.disabled=true;btn.textContent="Sending…";done.hidden=true;
+const data={access_key:"1a17d6c3-e036-49d0-9c90-c8712a7f50de",subject:"New call request from the Galleon Growth website",from_name:"Galleon Growth website",name:(n+" "+v("ln")).trim(),email:v("em"),company:v("co")||"Not given",need:v("need"),botcheck:form.querySelector('[name="botcheck"]').checked};
+try{const r=await fetch("https://api.web3forms.com/submit",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)});const j=await r.json();if(!j.success)throw new Error(j.message);
+done.textContent=`Thanks${n?", "+n:""}! Your request is in. Golda will be in touch soon to set up your call.`;form.reset();}
+catch(err){done.textContent="Sorry, your message didn't go through. Please try again, or message Golda on LinkedIn at linkedin.com/in/goldagomez.";}
+done.hidden=false;btn.disabled=false;btn.textContent="Book my call";});
 }
 </script>
 <script>

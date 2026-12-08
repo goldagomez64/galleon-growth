@@ -272,3 +272,4 @@ figcaption{font-size:13px;color:var(--soft);margin-top:10px}
 .industries li{background:var(--sage);border:1px solid var(--sage2);border-radius:999px;padding:8px 16px;font-size:14px;color:var(--ink);line-height:1.4}
 .links a{flex:none}
 @media(max-width:1180px){.links{display:none}nav.top .btn{margin-left:auto}}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
