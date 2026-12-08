@@ -273,3 +273,15 @@ figcaption{font-size:13px;color:var(--soft);margin-top:10px}
 .links a{flex:none}
 @media(max-width:1180px){.links{display:none}nav.top .btn{margin-left:auto}}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.wrap.narrow{max-width:760px}
+.byline{margin-top:18px;font-size:14px;color:var(--soft);font-weight:500}
+.pagehead .kicker a{color:inherit}
+.prose{font-size:17px;color:#36433f}
+.prose p{margin:0 0 20px}
+.prose h2{font-size:clamp(24px,2.6vw,30px);margin:40px 0 14px}
+.prose ul,.prose ol{margin:0 0 22px;padding-left:22px;display:grid;gap:10px}
+.prose strong{color:var(--ink);font-weight:600}
+.prose a{color:var(--rose)}
+.post h3 a{text-decoration:none}
+.post h3 a:hover{text-decoration:underline;text-underline-offset:4px}
+.post .more{margin-top:auto;color:var(--rose);font-weight:500;font-size:14px;text-decoration:none}

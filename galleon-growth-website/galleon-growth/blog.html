@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Blog · Galleon Growth</title>
+<meta name="description" content="Practical articles on marketing, AI and growth for founders, startups and small businesses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<nav class="top" aria-label="Main">
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+  <a class="logo" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14.5" fill="#faf1d6" stroke="#c9a24a"/><path d="M8 19h14l-2 4H10z" fill="#8c705c"/><path d="M15 6v13" stroke="#8c705c" stroke-width="1.4"/><path d="M15.8 7c4 2 5 6 4.6 10h-4.6z" fill="#fff" stroke="#c9a24a" stroke-width=".6"/><path d="M14.2 9c-3 2-3.6 5-3.4 8h3.4z" fill="#fff" stroke="#c9a24a" stroke-width=".6"/></svg>Galleon Growth</a>
+  <div class="links">
+    <a href="about.html">About Galleon</a>
+    <a href="founder.html">About the Founder</a>
+    <a href="index.html#services">Services</a>
+    <a href="wall.html">Wall of Love</a>
+    <a href="resources.html" aria-current="page">Resources</a>
+  </div>
+  <a class="btn main" href="index.html#contact">Book a call</a>
+</nav>
+<div class="menu" id="menu" hidden><div class="menuin"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Galleon</a></li><li><a href="founder.html">About the Founder</a></li><li><a href="index.html#services">Services</a></li><li><a href="wall.html">Wall of Love</a></li><li><a href="resources.html">Resources</a></li><li><a href="blog.html">Blog</a></li><li><a href="index.html#contact">Book a call</a></li></ul><p>Barcelona · Manila · <a href="https://www.linkedin.com/in/goldagomez">LinkedIn</a></p></div></div>
+
+
+<header class="band pagehead">
+  <div class="wrap">
+    <p class="kicker">Blog</p>
+    <h1 style="margin-top:18px">Marketing, AI and growth, <em style="color:var(--rose)">explained simply.</em></h1>
+    <p class="lead">Practical articles for founders, startups and small businesses. No jargon, no fluff.</p>
+  </div>
+</header>
+
+<section class="band" id="posts">
+  <div class="wrap">
+    <div class="grid3 posts"><article class="card post"><small>AI · 8 December 2026</small><h3><a href="blog/ai-marketing-small-business.html">How small businesses can use AI for marketing</a></h3><p>Small businesses get the most from AI on repetitive, text-heavy work. Here is where to start, and where to keep a human in the loop.</p><a class="more" href="blog/ai-marketing-small-business.html">Read article →</a></article><article class="card post"><small>Leadership · 8 December 2026</small><h3><a href="blog/fractional-head-of-marketing.html">What is a fractional Head of Marketing, and does my startup need one?</a></h3><p>A senior marketing leader who works with you part-time. Here is what they do, and the signs your startup needs one.</p><a class="more" href="blog/fractional-head-of-marketing.html">Read article →</a></article><article class="card post"><small>Hiring · 8 December 2026</small><h3><a href="blog/marketing-generalist-vs-specialist.html">Marketing generalist vs specialist: who should a startup hire first?</a></h3><p>Most startups should hire a senior generalist first. Here is why, and when specialists start to pay off.</p><a class="more" href="blog/marketing-generalist-vs-specialist.html">Read article →</a></article></div>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap">
+    <div><div class="rule"></div><h2>Ready to see your next step clearly?</h2><p class="lead">Book a call and leave with a clear first step for your marketing. If we're not the right fit, we'll tell you who is.</p></div>
+    <div class="cta" style="margin:0"><a class="btn main" href="index.html#contact">Book a call</a><a class="btn ghost" href="https://www.linkedin.com/in/goldagomez">Message Golda on LinkedIn</a></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div><a class="logo" href="index.html" style="color:var(--ink)">Galleon Growth</a><p style="margin-top:12px">Expert marketing strategies. Practical delivery. Early-stage budget.</p><p style="margin-top:10px">Barcelona · Manila</p></div>
+    <div><h3>Company</h3><ul><li><a href="about.html">About Galleon</a></li><li><a href="founder.html">About the Founder</a></li><li><a href="index.html#experience">Our Experience</a></li></ul></div>
+    <div><h3>Services</h3><ul><li><a href="index.html#services">Signature offers</a></li><li><a href="index.html#contact">Book a call</a></li></ul></div>
+    <div><h3>Connect</h3><ul><li><a href="https://www.linkedin.com/in/goldagomez">LinkedIn</a></li><li><a href="blog.html">Blog</a></li><li><a href="resources.html">Insights and FAQ</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 Galleon Growth</span><span>Privacy Policy</span><span>Cookie Policy</span><span>Legal Notice</span></div>
+</footer>
+<script>
+{const b=document.getElementById("burger"),m=document.getElementById("menu");
+const set=o=>{m.hidden=!o;b.setAttribute("aria-expanded",o);b.setAttribute("aria-label",o?"Close menu":"Open menu");b.classList.toggle("open",o);};
+b.addEventListener("click",()=>set(m.hidden));
+m.addEventListener("click",e=>{if(e.target.closest("a")||e.target===m)set(false);});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!m.hidden){set(false);b.focus();}});}
+</script>
+</body>
+</html>
