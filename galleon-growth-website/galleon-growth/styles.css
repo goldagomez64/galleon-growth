@@ -240,7 +240,7 @@ figcaption{font-size:13px;color:var(--soft);margin-top:10px}
 .ticks li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:1px;background:var(--rose)}
 @media(max-width:600px){.pack{grid-template-columns:minmax(0,1fr);gap:24px}.pack figure{max-width:240px}}
 .ai{background:var(--powder)}
-.scope{list-style:none;margin:-12px 0 40px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.scope{list-style:none;margin:-12px 0 32px;padding:0;display:flex;flex-wrap:wrap;gap:10px}
 .scope li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:500;color:var(--ink)}
 .cw{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;align-items:start}
 .cwcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px}
@@ -308,3 +308,8 @@ figcaption{font-size:13px;color:var(--soft);margin-top:10px}
 .cs-solo .cstext{max-width:720px}
 .podcard{max-width:340px}
 .podcard .yt{border:1px solid var(--line)}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 48px}
+.role{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px}
+.role h4{margin:0 0 8px;font-family:Montserrat,sans-serif;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--rose)}
+.role p{font-size:15px;color:#45524f;line-height:1.65}
+@media(max-width:820px){.roles{grid-template-columns:minmax(0,1fr)}}
