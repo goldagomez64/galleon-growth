@@ -33,7 +33,7 @@ Static site for Galleon Growth (founder: Golda Gomez). Deployed on Vercel from t
 
 ### Don't
 1. No invented statistics, case studies, client results, quotes or testimonials.
-2. No client names or confidential details (Tinder, ABC/Heineken, Splash, MCC, Kalinto or others) beyond what is already public on the Wall of Love page.
+2. No client names or confidential details (Tinder, ABC/Heineken, Splash, MCC, Kalinto or others) beyond what is already public on the Projects page.
 3. No claims about Galleon Growth's own results or prices; no promises like "double your leads".
 4. No legal, tax, immigration or financial advice. EU–Philippines posts stay at marketing and market-entry strategy and suggest a local adviser for the rest.
 5. No profanity, curse words or crude language.
